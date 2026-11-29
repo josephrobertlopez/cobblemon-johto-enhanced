@@ -1,5 +1,9 @@
 # Cobblemon Johto Enhanced
 
+> **Status:** Finished. Hobby project.
+>
+> **Family:** Hobby
+
 Cobblemon datapack/mod for Minecraft featuring the Johto region.
 
 ## File
